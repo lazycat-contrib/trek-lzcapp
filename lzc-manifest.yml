@@ -24,8 +24,8 @@ application:
 services:
   trek-app:
     # mauriceboe/trek:3.4.1
-    # upstream: mauriceboe/trek:5.2.2
-    image: docker.1ms.run/mauriceboe/trek:5.2.2
+    # upstream: mauriceboe/trek:5.3.0
+    image: docker.1ms.run/mauriceboe/trek:5.3.0
     environment:
       - NODE_ENV=production
       - PORT=3000
